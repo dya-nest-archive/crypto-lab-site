@@ -86,3 +86,26 @@ section.sec-enc h2 .n{background:#ef4444}section.sec-dec h2 .n{background:#3b82f
 .xlines{margin:.4rem 0;direction:ltr;text-align:left}.xrow{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .5rem;margin:.3rem 0;padding:.3rem .6rem;background:var(--bg2);border:1px solid var(--bd);border-radius:8px;font:.95rem/1.6 ui-monospace,Consolas,monospace}
 .xtxt{white-space:pre-wrap;word-break:break-word}
 table.xmat{border-collapse:separate;border-spacing:0;border-left:2px solid var(--tx);border-right:2px solid var(--tx);border-radius:6px;margin:.1rem .2rem}table.xmat td{padding:.15rem .55rem;text-align:center;font-weight:600;min-width:1.6rem}
+section.sec-cmp{border:2px solid #22c55e;box-shadow:0 0 18px rgba(34,197,94,.35),inset 0 0 12px rgba(34,197,94,.08)}section.sec-cmp h2 .n{background:#22c55e}.sec-cmp .dstep{border:1px solid rgba(34,197,94,.55);box-shadow:0 0 10px rgba(34,197,94,.22)}.sec-cmp .deep-box{border-inline-start-color:#22c55e}
+
+.site-footer{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;justify-content:center;padding:1rem 1rem 1.4rem;border-top:1px solid var(--bd);background:var(--bg2);color:var(--mut);font-size:.92rem}
+.site-footer a{color:var(--tx);text-decoration:none}.ft-brand{display:inline-flex;align-items:center;gap:.5rem;font-weight:600}.ft-brand img{border-radius:8px}.ft-about{border:1px solid var(--bd);border-radius:999px;padding:.25rem .9rem;background:var(--card)}.ft-about:hover,.ft-brand:hover span{color:var(--pri)}
+.about{max-width:860px;margin:0 auto;padding:1rem;display:grid;gap:1rem}
+.ab-hero{position:relative;overflow:hidden;text-align:center;padding:2rem 1rem 1.6rem;border-radius:20px;color:#fff;background:linear-gradient(135deg,#0f4c5c,#12304a 55%,#0f1d33);box-shadow:var(--sh)}
+.ab-hero h1{margin:.6rem 0 .2rem;font-size:1.7rem}.ab-sub{margin:0 auto;max-width:34rem;color:#c9d6e8}
+.ab-orb{position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#19c3b155,transparent 70%);inset-inline-end:-60px;top:-70px;animation:abfloat 7s ease-in-out infinite}
+.ab-logo{position:relative;border-radius:26px;box-shadow:0 8px 30px #0008;animation:abpop .7s cubic-bezier(.2,1.4,.4,1) both}
+.ab-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.2rem 0}
+.ab-stat{background:#ffffff14;border:1px solid #ffffff26;border-radius:14px;padding:.6rem .3rem}.ab-stat b{display:block;font-size:1.6rem;color:#f6b73c}.ab-stat span{font-size:.8rem;color:#c9d6e8}
+.ab-cta{display:inline-block;text-decoration:none;padding:.7rem 1.3rem;min-height:44px}
+.ab-card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:1rem}.ab-card h2{margin:.2rem 0 .6rem;font-size:1.25rem}.ab-card h3{margin:1rem 0 .5rem;font-size:1rem;color:var(--mut)}
+.ab-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:.6rem}@media(min-width:640px){.ab-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ab-app{display:flex;gap:.8rem;align-items:center;padding:.7rem;border:1px solid var(--bd);border-radius:14px;background:var(--bg2);text-decoration:none;color:var(--tx);transition:transform .18s,border-color .18s,box-shadow .18s;animation:abin .5s both;animation-delay:calc(var(--i)*60ms);min-height:64px}
+.ab-app:hover,.ab-app:focus-visible{transform:translateY(-3px);border-color:var(--pri);box-shadow:var(--sh)}
+.ab-app img{flex:none;width:56px;height:56px;border-radius:14px;object-fit:cover}.ab-t{min-width:0;display:grid;gap:.1rem}.ab-t b{font-size:.98rem}.ab-t small{color:var(--mut);line-height:1.4}.ab-t em{font-style:normal;font-size:.72rem;color:var(--pri)}
+@keyframes abfloat{50%{transform:translateY(24px)}}@keyframes abpop{from{transform:scale(.6);opacity:0}}@keyframes abin{from{transform:translateY(12px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.ab-orb,.ab-logo,.ab-app{animation:none}}
+.formula{max-width:100%;overflow-x:auto;overflow-y:hidden}.formula .katex-display{margin:.3em 0}.formula .katex{white-space:normal}
+section>div,.deep-box{min-width:0;max-width:100%}
+.formula{display:block;width:100%;max-width:calc(100vw - 3rem);box-sizing:border-box}.katex-display>.katex{max-width:100%}
+.formula .katex .base{white-space:normal!important;overflow-wrap:anywhere}.formula .katex-html{max-width:100%}
