@@ -72,3 +72,11 @@ html,body{max-width:100%;overflow-x:hidden}main,#view{min-width:0;max-width:100%
 .note{white-space:pre-wrap;line-height:1.7;margin:.4rem 0}.viz-multi{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-start}.deep h4{margin:.9rem 0 .2rem}.deep p{white-space:pre-wrap;line-height:1.75;margin:.2rem 0}
 .dstep{border:1px solid var(--bd);border-radius:10px;padding:.6rem .8rem;margin:.6rem 0;background:var(--card)}.dstep .step-title{margin-top:0}.detail-steps{margin-top:.8rem}
 .deep-box{margin:.5rem 0 .9rem;padding:.6rem .8rem;border-inline-start:3px solid var(--pri);background:var(--card);border-radius:8px}.deep-box .dl{text-align:start;margin:.25rem 0;line-height:1.7}.detail .formula,section .formula{overflow-x:auto;max-width:100%}
+
+section.sec-enc{border:2px solid #ef4444;box-shadow:0 0 18px rgba(239,68,68,.35),inset 0 0 12px rgba(239,68,68,.08)}
+section.sec-dec{border:2px solid #3b82f6;box-shadow:0 0 18px rgba(59,130,246,.35),inset 0 0 12px rgba(59,130,246,.08)}
+section.sec-enc h2 .n{background:#ef4444}section.sec-dec h2 .n{background:#3b82f6}
+.sec-enc .dstep{border:1px solid rgba(239,68,68,.55);box-shadow:0 0 10px rgba(239,68,68,.22)}
+.sec-dec .dstep{border:1px solid rgba(59,130,246,.55);box-shadow:0 0 10px rgba(59,130,246,.22)}
+.sec-enc .deep-box{border-inline-start-color:#ef4444}.sec-dec .deep-box{border-inline-start-color:#3b82f6}
+.deep-box.intro{background:rgba(250,204,21,.08);border-inline-start-color:#eab308!important}
