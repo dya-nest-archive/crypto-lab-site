@@ -105,7 +105,12 @@ section.sec-cmp{border:2px solid #22c55e;box-shadow:0 0 18px rgba(34,197,94,.35)
 .ab-app img{flex:none;width:56px;height:56px;border-radius:14px;object-fit:cover}.ab-t{min-width:0;display:grid;gap:.1rem}.ab-t b{font-size:.98rem}.ab-t small{color:var(--mut);line-height:1.4}.ab-t em{font-style:normal;font-size:.72rem;color:var(--pri)}
 @keyframes abfloat{50%{transform:translateY(24px)}}@keyframes abpop{from{transform:scale(.6);opacity:0}}@keyframes abin{from{transform:translateY(12px);opacity:0}}
 @media(prefers-reduced-motion:reduce){.ab-orb,.ab-logo,.ab-app{animation:none}}
-.formula{max-width:100%;overflow-x:auto;overflow-y:hidden}.formula .katex-display{margin:.3em 0}.formula .katex{white-space:normal}
+.formula{max-width:100%;overflow-x:auto;overflow-y:hidden}.formula .katex-display{margin:.3em 0}.formula .katex{white-space:nowrap}
 section>div,.deep-box{min-width:0;max-width:100%}
-.formula{display:block;width:100%;max-width:calc(100vw - 3rem);box-sizing:border-box}.katex-display>.katex{max-width:100%}
-.formula .katex .base{white-space:normal!important;overflow-wrap:anywhere}.formula .katex-html{max-width:100%}
+.formula{display:block;width:100%;max-width:calc(100vw - 3rem);box-sizing:border-box}
+.formula .katex .base{white-space:nowrap!important}
+/* KaTeX must keep its own layout: no wrapping/shrinking of internals */
+.katex,.katex *{max-width:none!important;overflow-wrap:normal!important;word-break:normal!important;word-wrap:normal!important}
+.katex{white-space:nowrap!important;direction:ltr;text-align:left}
+.katex .base{white-space:nowrap!important;display:inline-block}
+.formula,.katex-display{direction:ltr;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
